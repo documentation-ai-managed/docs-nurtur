@@ -1,0 +1,125 @@
+---
+title: Changelog
+description: Stay informed about the latest updates, new features, and improvements in Nurtur.
+---
+
+## Recent Updates
+
+<Callout kind="info">
+  Nurtur releases updates regularly to enhance your documentation experience. Check the [GitHub releases page](https://github.com/example/nurtur/releases) for full details and download links.
+</Callout>
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+## New Features
+
+- Added real-time collaboration for shared documentation spaces
+- Introduced advanced search with full-text indexing across all projects
+
+## Improvements
+
+- Enhanced page load performance by `>30%` through optimized asset delivery
+- Improved mobile responsiveness for better editing on tablets
+
+## Bug Fixes
+
+- Fixed markdown rendering issues with nested lists
+- Resolved authentication token refresh errors during long sessions
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+## New Features
+
+- Integrated version history with diff viewer for tracking changes
+- Added export options for PDF and HTML from documentation spaces
+
+## Bug Fixes
+
+- Corrected image upload failures in certain browser environments
+- Patched cross-site scripting vulnerability in custom CSS editor
+
+## Improvements
+
+- Streamlined onboarding flow with interactive tutorials
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["breaking", "feature"]}>
+## Initial Release
+
+- Core documentation workspace with unlimited pages and projects
+- Full markdown editor with live preview and syntax highlighting
+- User authentication via email/password and OAuth providers
+
+## Breaking Changes
+
+- Updated API endpoints to use `/v1/` prefix for better versioning
+</Update>
+
+## How to Upgrade
+
+Follow these steps to update your Nurtur instance to the latest version.
+
+<Steps>
+  <Step title="Backup Your Data" icon="database">
+    Create a full backup of your documentation spaces.
+
+````bash
+nurtur backup --all-spaces --output=/path/to/backup
+````
+  </Step>
+  <Step title="Download Release" icon="download">
+    Fetch the latest release from GitHub.
+
+````bash
+curl -L https://github.com/example/nurtur/releases/download/v1.2.0/nurtur-v1.2.0.tar.gz | tar -xz
+````
+  </Step>
+  <Step title="Run Migration" icon="settings">
+    Apply database migrations if needed.
+
+````bash
+nurtur migrate --version=1.2.0
+````
+  </Step>
+  <Step title="Restart Service" icon="refresh-cw">
+    Restart your Nurtur service.
+
+````bash
+systemctl restart nurtur
+# or
+docker-compose restart
+````
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Test upgrades in a staging environment first. Review the migration guide in each release notes for specific instructions.
+</Callout>
+
+## Upcoming Changes
+
+<Columns cols={2}>
+  <Card title="AI-Powered Editing" icon="bot" href="#ai-editing">
+    Coming in v1.3.0: Auto-suggest content and smart formatting.
+  </Card>
+  <Card title="Advanced Analytics" icon="bar-chart-3" href="#analytics">
+    Track document views and engagement metrics.
+  </Card>
+</Columns>
+
+<Expandable title="Preview: AI Editing Details" default-open="false">
+  The upcoming AI features will include content generation from prompts and automatic table of contents creation. Enable via workspace settings.
+</Expandable>
+
+## Quick Links
+
+<Columns cols={3}>
+  <Card title="GitHub Releases" icon="github" href="https://github.com/example/nurtur/releases" target="_blank">
+    Download assets and view full changelogs.
+  </Card>
+  <Card title="Migration Guide" icon="book-open" href="/configuration">
+    Detailed upgrade instructions.
+  </Card>
+  <Card title="Report Issues" icon="bug" href="https://github.com/example/nurtur/issues/new" target="_blank">
+    Help us improve Nurtur.
+  </Card>
+</Columns>

@@ -1,0 +1,101 @@
+---
+title: Introduction to Nurtur
+description: Discover Nurtur, a comprehensive platform for organizing and managing your project documentation with ease and efficiency.
+---
+
+<Callout kind="info" title="Starter Kit Template">
+  This documentation was generated as a starter kit template based on your brand. Please review and customize the content to accurately reflect your product's features, APIs, and capabilities.
+</Callout>
+
+## What is Nurtur?
+
+Nurtur provides a centralized space for you to create, organize, and manage all your project documentation. You can build structured docs sites with markdown support, version control integration, and collaborative editing features. Whether you maintain API references, user guides, or internal wikis, Nurtur streamlines the process.
+
+You access your documentation workspace via `https://dashboard.example.com`, where you create projects and invite team members. Nurtur handles hosting, search, and analytics out of the box, so you focus on content.
+
+## Key Features
+
+Nurtur offers powerful tools to enhance your documentation workflow.
+
+<Columns cols={3}>
+  <Card title="Collaborative Editing" icon="users" href="#collaborative-editing">
+    Multiple team members edit simultaneously with real-time previews and change tracking.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="#version-control">
+    Integrate with GitHub or GitLab to sync changes and maintain version history.
+  </Card>
+  <Card title="Custom Domains" icon="globe" href="#custom-domains">
+    Publish docs on your own domain with SEO optimization and analytics.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+  Explore these features in depth through the [quickstart guide](/quickstart).
+</Callout>
+
+## Quick Start
+
+Get up and running with Nurtur in minutes.
+
+<Steps>
+  <Step title="Create Account" icon="user-plus">
+    Sign up at `https://dashboard.example.com/signup` using your email or GitHub account.
+  </Step>
+  <Step title="New Project" icon="plus">
+    Click "New Project" and select a template for API docs, user guides, or blank slate.
+  </Step>
+  <Step title="Add Content" icon="file-text">
+    Upload markdown files or use the visual editor to create your first page.
+  </Step>
+  <Step title="Publish" icon="rocket">
+    Preview changes, then publish to generate a live docs site.
+  </Step>
+</Steps>
+
+```javascript
+// Example: Fetch your projects via API
+const response = await fetch('https://api.example.com/v1/projects', {
+  headers: {
+    Authorization: `Bearer ${YOUR_API_KEY}`
+  }
+});
+const projects = await response.json();
+console.log(projects);
+```
+
+## Quick Navigation
+
+Jump to essential resources to accelerate your workflow.
+
+<Columns cols={2}>
+  <Card title="Quickstart" icon="zap" href="/quickstart">
+    Set up your first documentation project.
+  </Card>
+  <Card title="Authentication" icon="lock" href="/authentication">
+    Secure your API access and manage tokens.
+  </Card>
+  <Card title="Configuration" icon="settings" href="/configuration">
+    Customize themes, search, and integrations.
+  </Card>
+  <Card title="Changelog" icon="git-commit" href="/changelog">
+    Track the latest updates and improvements.
+  </Card>
+</Columns>
+
+## Who Should Use Nurtur?
+
+<ExpandableGroup>
+  <Expandable title="Developers and Teams" default-open="true">
+    Ideal for engineering teams building API docs or technical guides. You collaborate seamlessly with syntax highlighting and code blocks.
+  </Expandable>
+  <Expandable title="Product Managers">
+    Create user-facing documentation with embeds, videos, and interactive elements to improve onboarding.
+  </Expandable>
+  <Expandable title="Open Source Projects">
+    Host free docs sites with Git integration, perfect for maintainers sharing project details.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="success">
+  Ready to start? Follow the [Quick Start](#quick-start) steps above or dive into the quickstart guide.
+</Callout>

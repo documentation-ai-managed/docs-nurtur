@@ -1,0 +1,124 @@
+---
+title: Core Features
+description: Explore the essential tools and capabilities in Nurtur that streamline documentation creation, organization, and collaboration.
+---
+
+## Overview
+
+Nurtur provides powerful features to help you build, organize, and share documentation efficiently. You can create structured knowledge bases, collaborate with teams in real time, search content effortlessly, and customize the look to match your brand.
+
+<Columns cols={2}>
+  <Card title="Structured Hierarchies" icon="file-tree" href="#document-structuring">
+    Organize docs with folders, pages, and subpages.
+  </Card>
+  <Card title="Real-Time Collaboration" icon="users" href="#collaboration">
+    Edit together and share securely.
+  </Card>
+  <Card title="Advanced Search" icon="search" href="#search">
+    Find content quickly with filters.
+  </Card>
+  <Card title="Custom Themes" icon="palette" href="#customization">
+    Tailor appearance with CSS and themes.
+  </Card>
+</Columns>
+
+## Document Structuring and Hierarchies
+
+Build intuitive documentation hierarchies using Nurtur's folder and page system. You create a tree-like structure where parent pages nest child pages, making navigation natural for users.
+
+<Steps>
+  <Step title="Create a Folder" icon="folder">
+    In the sidebar, click the `+` icon and select "New Folder". Name it "API Reference".
+  </Step>
+  <Step title="Add Pages" icon="file">
+    Inside the folder, add pages like "Endpoints" and "Authentication". Drag to reorder.
+  </Step>
+  <Step title="Nest Subpages" icon="chevron-right">
+    Right-click a page and select "New Subpage" for deeper hierarchies.
+  </Step>
+</Steps>
+
+This setup supports unlimited nesting, perfect for complex projects.
+
+<Callout kind="tip">
+  Use hierarchies to mirror your product's structure, like grouping by "Guides" > "Quickstart" > "Installation".
+</Callout>
+
+## Collaboration and Sharing Options
+
+Invite team members and control access with granular permissions. You share docs publicly, privately, or via password-protected links.
+
+<Tabs>
+  <Tab title="Team Collaboration" icon="users">
+    Add collaborators via email. They get edit or view access.
+    
+    ```javascript
+    // Example: Set permissions via API
+    await nurtur.team.invite("team@company.com", "editor");
+    ```
+  </Tab>
+  <Tab title="Public Sharing" icon="globe">
+    Publish pages with a share link. Track views in analytics.
+    
+    ```bash
+    nurtur publish --page "quickstart" --public
+    ```
+  </Tab>
+  <Tab title="Embed Options" icon="code">
+    Generate embed codes for your site.
+    
+    <Image
+      src="https://via.placeholder.com/600x300/3B82F6/white?text=Embed+Preview"
+      alt="Nurtur embed preview"
+      width="600"
+      height="300"
+    />
+  </Tab>
+</Tabs>
+
+## Search and Filtering Tools
+
+Nurtur's search scans titles, content, and tags instantly. You filter by tags, authors, or dates for precise results.
+
+| Feature | Description | Use Case |
+|---------|-------------|----------|
+| Full-Text Search | Matches keywords anywhere | Finding API endpoints |
+| Tag Filters | Click tags to narrow results | "beta" or "deprecated" |
+| Advanced Filters | Date range, author | Recent updates by team lead |
+
+```javascript
+// Client-side search example
+const results = await nurtur.search("authentication", {
+  tags: ["api"],
+  dateFrom: "2024-01-01"
+});
+```
+
+## Customization and Themes
+
+Personalize your docs with custom themes and CSS. Upload logos, set brand colors like `#3B82F6`, and configure layouts.
+
+<CodeGroup tabs="JSON,CSS">
+  ```json
+  {
+    "theme": {
+      "primaryColor": "#3B82F6",
+      "logo": "https://your-site.com/logo.png"
+    }
+  }
+  ```
+  ```css
+  /* Custom CSS override */
+  .header {
+    background: linear-gradient(135deg, #3B82F6, #1D4ED8);
+  }
+  ```
+</CodeGroup>
+
+<Expandable title="Advanced Theming" default-open="false">
+  Integrate custom fonts and components via the theme editor. Preview changes live before publishing.
+</Expandable>
+
+<Callout kind="success">
+  Ready to try these features? Start with [Quickstart](/quickstart).
+</Callout>
